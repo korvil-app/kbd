@@ -1,0 +1,10 @@
+{
+ "ia": "K-B.D",
+ "automacoes": [
+  {
+   "nome": "organizar e limpar dados automaticamente",
+   "quando": "sempre, em segundo plano",
+   "salva": "memoria/memoria.json"
+  }
+ ]
+}
