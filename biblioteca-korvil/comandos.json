@@ -1,0 +1,59 @@
+{
+  "ia": "K-B.D",
+  "repo": "kbd",
+  "nicho": "dados, pesquisa e fontes",
+  "comandos": [
+    {
+      "nome": "Pesquisa profunda com fontes",
+      "tipo": "funciona-aqui"
+    },
+    {
+      "nome": "Biblioteca de conhecimento",
+      "tipo": "funciona-aqui"
+    },
+    {
+      "nome": "Memória oficial do KORVIL",
+      "tipo": "funciona-aqui"
+    },
+    {
+      "nome": "Cache de link, resumo e data",
+      "tipo": "pronto-para-conectar-ou-chama-dona"
+    },
+    {
+      "nome": "Planilhas e dados organizados",
+      "tipo": "pronto-para-conectar-ou-chama-dona"
+    },
+    {
+      "nome": "Comparação estudo antigo x novo",
+      "tipo": "pronto-para-conectar-ou-chama-dona"
+    },
+    {
+      "nome": "Conectores de dados prontos para ligar",
+      "tipo": "pronto-para-conectar-ou-chama-dona"
+    },
+    {
+      "nome": "Busca dentro de tudo do KORVIL",
+      "tipo": "pronto-para-conectar-ou-chama-dona"
+    },
+    {
+      "nome": "Relatórios com fonte",
+      "tipo": "pronto-para-conectar-ou-chama-dona"
+    },
+    {
+      "nome": "Qualificar clientes e informações",
+      "tipo": "pronto-para-conectar-ou-chama-dona"
+    }
+  ],
+  "combinacoes": {
+    "pesquisa": "kbd",
+    "extracao": "klone",
+    "voz": "konversa",
+    "imagem_camera": "kor",
+    "edicao": "keditor",
+    "texto": "kai",
+    "construcao": "forja",
+    "automacao": "sok",
+    "memoria": "alfa",
+    "entrega": "omega"
+  }
+}
