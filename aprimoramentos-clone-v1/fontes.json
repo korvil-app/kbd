@@ -1,0 +1,21 @@
+{
+  "repo": "kbd",
+  "observacao": "so URLs oficiais confirmadas na pesquisa; funcao resumida em palavras nossas, sem copiar texto, logo ou codigo fechado",
+  "fontes": [
+    {
+      "fonte": "Supabase features",
+      "url": "https://supabase.com/features",
+      "funcao_resumida": "Postgres, Vector, Auth, Storage, Realtime Broadcast Presence e Postgres changes, e autorizacao por Row Level Security"
+    },
+    {
+      "fonte": "Supabase switch from Firebase",
+      "url": "https://supabase.com/solutions/switch-from-firebase",
+      "funcao_resumida": "banco SQL real, seguranca por linha, auth, storage, realtime e busca por vetor integrados"
+    },
+    {
+      "fonte": "ChatGPT memory help",
+      "url": "https://help.openai.com/articles/8590148",
+      "funcao_resumida": "memoria usa preferencias e detalhes relevantes de conversas e fontes disponiveis, com controles do usuario"
+    }
+  ]
+}

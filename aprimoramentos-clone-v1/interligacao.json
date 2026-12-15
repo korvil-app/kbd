@@ -1,0 +1,94 @@
+{
+  "pacote": "kbd",
+  "regra": "cada coisa so no repo da IA dona; combinado conecta por eventos korvil:*",
+  "pronuncia_falada": "sem ponto e sem traco ao falar os nomes",
+  "ias": [
+    {
+      "id": "kai",
+      "dona_de": "texto e prompt",
+      "repo": "kai"
+    },
+    {
+      "id": "konversa",
+      "dona_de": "voz",
+      "repo": "konversa"
+    },
+    {
+      "id": "kor",
+      "dona_de": "camera e imagem vista",
+      "repo": "kor"
+    },
+    {
+      "id": "keditor",
+      "dona_de": "edicao e geracao final de imagem e video",
+      "repo": "keditor"
+    },
+    {
+      "id": "kbd",
+      "dona_de": "dado, banco e pesquisa",
+      "repo": "kbd"
+    },
+    {
+      "id": "alfa",
+      "dona_de": "memoria e guarda",
+      "repo": "alfa"
+    },
+    {
+      "id": "sok",
+      "dona_de": "automacao, agentes e integracoes",
+      "repo": "sok"
+    },
+    {
+      "id": "forja",
+      "dona_de": "construcao",
+      "repo": "forja"
+    },
+    {
+      "id": "omega",
+      "dona_de": "execucao de comandos do sistema",
+      "repo": "omega"
+    },
+    {
+      "id": "klone",
+      "dona_de": "clonagem e recriacao",
+      "repo": "klone"
+    },
+    {
+      "id": "sistemak",
+      "dona_de": "setor sistema",
+      "repo": "sistemak"
+    },
+    {
+      "id": "ktp",
+      "dona_de": "treino e projeto transformacao",
+      "repo": "ktp"
+    },
+    {
+      "id": "kafortunado",
+      "dona_de": "setor financeiro e sorte",
+      "repo": "kafortunado"
+    },
+    {
+      "id": "kalma",
+      "dona_de": "setor alma e bem estar",
+      "repo": "kalma"
+    },
+    {
+      "id": "kloja",
+      "dona_de": "loja",
+      "repo": "kloja"
+    },
+    {
+      "id": "komfome",
+      "dona_de": "alimentacao e delivery",
+      "repo": "komfome"
+    }
+  ],
+  "eventos": [
+    "korvil:kbd:mudanca",
+    "korvil:kbd:consulta",
+    "korvil:evolucao"
+  ],
+  "evolucao_compartilhada": "toda IA registra evolucao em korvil:evolucao; alfa guarda, kbd indexa dado, sok automatiza, forja constroi; nenhuma invade a funcao da outra",
+  "limites": "conta, chave ou servidor externo: pronto para conectar e avisando, sem fingir resultado"
+}
