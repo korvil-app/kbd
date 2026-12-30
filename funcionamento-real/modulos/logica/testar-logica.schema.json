@@ -1,0 +1,12 @@
+{
+  "funcao": "testar-logica",
+  "categoria": "logica",
+  "dona": "K-B.D",
+  "entrada": {
+    "type": "string"
+  },
+  "saida": {
+    "ok": "boolean",
+    "resultado": "string"
+  }
+}

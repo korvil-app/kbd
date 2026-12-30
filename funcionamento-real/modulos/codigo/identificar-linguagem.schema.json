@@ -1,0 +1,12 @@
+{
+  "funcao": "identificar-linguagem",
+  "categoria": "codigo",
+  "dona": "K-B.D",
+  "entrada": {
+    "type": "string"
+  },
+  "saida": {
+    "ok": "boolean",
+    "resultado": "string"
+  }
+}

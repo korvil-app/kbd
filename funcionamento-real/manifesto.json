@@ -1,0 +1,101 @@
+{
+  "ia": "K-B.D",
+  "repo": "korvil-app/kbd",
+  "funcao": "logica, dados, codigo e compactacao",
+  "versao": "2026-12-30.1",
+  "ativacao": "automatica ao abrir",
+  "pecas": [
+    {
+      "nome": "Magika",
+      "url": "https://github.com/google/magika",
+      "licenca": "Apache-2.0",
+      "uso": "tipo arquivo"
+    },
+    {
+      "nome": "tree-sitter",
+      "url": "https://github.com/tree-sitter/tree-sitter",
+      "licenca": "MIT",
+      "uso": "AST"
+    },
+    {
+      "nome": "ast-grep",
+      "url": "https://github.com/ast-grep/ast-grep",
+      "licenca": "MIT",
+      "uso": "busca estrutural"
+    },
+    {
+      "nome": "ESLint",
+      "url": "https://github.com/eslint/eslint",
+      "licenca": "MIT",
+      "uso": "lint JS"
+    },
+    {
+      "nome": "Ruff",
+      "url": "https://github.com/astral-sh/ruff",
+      "licenca": "MIT",
+      "uso": "lint Python"
+    },
+    {
+      "nome": "zstd",
+      "url": "https://github.com/facebook/zstd",
+      "licenca": "BSD-3-Clause",
+      "uso": "compactacao sem perda"
+    },
+    {
+      "nome": "desync",
+      "url": "https://github.com/folbricht/desync",
+      "licenca": "BSD-3-Clause",
+      "uso": "chunks dedup"
+    },
+    {
+      "nome": "xdelta",
+      "url": "https://github.com/jmacd/xdelta",
+      "licenca": "Apache-2.0",
+      "uso": "delta binario"
+    },
+    {
+      "nome": "Dexie",
+      "url": "https://github.com/dexie/Dexie.js",
+      "licenca": "Apache-2.0",
+      "uso": "offline IndexedDB"
+    }
+  ],
+  "categorias": {
+    "logica": [
+      "montar-algoritmo",
+      "validar-schema",
+      "funcao-chamada",
+      "regras-kod",
+      "testar-logica"
+    ],
+    "codigo": [
+      "gerar-codigo",
+      "revisar-codigo",
+      "identificar-linguagem",
+      "analisar-ast",
+      "corrigir-erro"
+    ],
+    "compactacao": [
+      "compactar-sem-perda",
+      "descompactar",
+      "provar-volta-hash",
+      "deduplicar-blocos",
+      "delta-versoes"
+    ],
+    "dados": [
+      "guardar-offline",
+      "buscar-dados",
+      "sincronizar",
+      "exportar",
+      "importar"
+    ]
+  },
+  "regras": [
+    "um dono por funcao",
+    "sem apagar antigo",
+    "sem segredos",
+    "licenca respeitada",
+    "compactacao sem perda com hash",
+    "buscador confere licenca antes"
+  ]
+}

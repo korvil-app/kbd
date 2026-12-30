@@ -1,0 +1,12 @@
+{
+  "funcao": "buscar-dados",
+  "categoria": "dados",
+  "dona": "K-B.D",
+  "entrada": {
+    "type": "string"
+  },
+  "saida": {
+    "ok": "boolean",
+    "resultado": "string"
+  }
+}
