@@ -1,0 +1,22 @@
+{
+  "ia": "K-B.D",
+  "fala": "KBD",
+  "repo": "korvil-app/kbd",
+  "funcao": "logica, dados e codigo em todas as linguagens, incluindo K-O.D",
+  "faz": "calcular, programar, logica, algoritmo",
+  "pagina": "https://korvil-app.github.io/kbd/funcionamento-real/fluxo-pesos/",
+  "papelNoFluxo": "entende o proprio repo e todos, aprende com o uso e alimenta o Alfa",
+  "sequencia": [
+    "alfa guarda e lembra",
+    "kai entende, decide e comanda",
+    "kbd monta logica e codigo",
+    "kor ve camera, tela e imagem",
+    "konversa fala, ouve e traduz",
+    "forja constroi e instala",
+    "omega executa e conclui",
+    "ktp treina todas",
+    "alfa aprende e atualiza os pesos"
+  ],
+  "todasAoMesmoTempo": true,
+  "combinacoesPossiveisPorIdeia": 65536
+}

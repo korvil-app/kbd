@@ -1,0 +1,1541 @@
+{
+  "versao": "2026-12-30.1",
+  "geradoEm": "2026-12-30T18:17:03.927023+00:00",
+  "sequencia": [
+    "alfa guarda e lembra",
+    "kai entende, decide e comanda",
+    "kbd monta logica e codigo",
+    "kor ve camera, tela e imagem",
+    "konversa fala, ouve e traduz",
+    "forja constroi e instala",
+    "omega executa e conclui",
+    "ktp treina todas",
+    "alfa aprende e atualiza os pesos"
+  ],
+  "mentalidade": [
+    "um dono por funcao, sem duplicar funcao, todas funcionando ao mesmo tempo combinadas",
+    "nunca apagar nem substituir versoes antigas; versao nova entra como arquivo novo",
+    "baixar arquivo completo e copiar codigo completo sempre visiveis, nunca travado",
+    "auto-save de tudo, sem botao de salvar",
+    "chaves e tokens so no cofre do aparelho, nunca em codigo, repo, download ou copia",
+    "nao mudar nada que KORVIL nao mandou mudar",
+    "so chamar de real o que foi testado; teste no aparelho dele e a prova",
+    "aprender com cada uso, ideia nova e correcao, atualizando indice, treino e pesos",
+    "nomes falados sem ponto nem traco: Kai, KBD, KOR, Sok, Kod"
+  ],
+  "repos": {
+    "alfa": {
+      "ia": "ALFA",
+      "funcao": "cerebro, memoria, fonte, backup e laboratorio",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "laboratorio/renderizador.html",
+        "prompt-master/",
+        "cerebro/",
+        "funcionamento-real/"
+      ]
+    },
+    "kai": {
+      "ia": "K-A.I",
+      "funcao": "pensamento, ideias e prompts, zero voz",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "prompt-master/index.html",
+        "funcionamento-real/"
+      ]
+    },
+    "kbd": {
+      "ia": "K-B.D",
+      "funcao": "logica, dados e codigo em todas as linguagens, incluindo K-O.D",
+      "arquivos": 103,
+      "bytes": 97728,
+      "pastas": {
+        "funcionamento-real": 103
+      },
+      "criacoes": [
+        "versoes/interna/logica/",
+        "funcionamento-real/"
+      ]
+    },
+    "kor": {
+      "ia": "K-O.R",
+      "funcao": "cameras, imagens, visual e construcao",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "konversa": {
+      "ia": "K-ONVERSA",
+      "funcao": "toda voz, conversa, mensagens e pronuncia",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "index.html (dicionario de pronuncia)",
+        "funcionamento-real/"
+      ]
+    },
+    "keditor": {
+      "ia": "K-EDITOR",
+      "funcao": "imagem e video",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "sok": {
+      "ia": "S.O.K",
+      "funcao": "sistema operacional, controla tudo",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "forja": {
+      "ia": "FORJA",
+      "funcao": "gera, cria, constroi e instala",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "k-onvertor/",
+        "funcionamento-real/"
+      ]
+    },
+    "omega": {
+      "ia": "OMEGA",
+      "funcao": "executa e conclui",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "sistemak": {
+      "ia": "SISTEMA K",
+      "funcao": "documentos e servicos",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "ktp": {
+      "ia": "K-TP",
+      "funcao": "treinamento personalizado e treina as IAs",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "versoes/interna/treinamento/",
+        "funcionamento-real/"
+      ]
+    },
+    "kafortunado": {
+      "ia": "K-AFORTUNADO",
+      "funcao": "financas e empreendedorismo",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "kalma": {
+      "ia": "K-ALMA",
+      "funcao": "saude e beleza",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "kloja": {
+      "ia": "K.L",
+      "funcao": "so vende, a loja",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "komfome": {
+      "ia": "K-OMFOME",
+      "funcao": "so comida",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "klone": {
+      "ia": "K-LONE",
+      "funcao": "clona e recria personalizado, sem plagio",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "funcionamento-real/"
+      ]
+    },
+    "kod": {
+      "ia": "K-O.D",
+      "funcao": "linguagem propria KORVIL",
+      "arquivos": 0,
+      "bytes": 0,
+      "pastas": {},
+      "criacoes": [
+        "linguagem/",
+        "funcionamento-real/"
+      ]
+    }
+  },
+  "arquivos": [
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/README.md",
+      "tamanho": 302,
+      "sha": "3e157e465443f12b2500ae6dd6756707898c8128",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/buscador-importador.js",
+      "tamanho": 262,
+      "sha": "508dad74a2c53d8ac84e9f17a35ef5bfe2471477",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/buscador-importador.py",
+      "tamanho": 803,
+      "sha": "0bc7d30c9d24ed7a5543b03177be69a2b7e982ef",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/compactacao.js",
+      "tamanho": 237,
+      "sha": "26e9c058fb61a097287f6cc7376ad23758b883bd",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/corretor-identificador.js",
+      "tamanho": 309,
+      "sha": "3455f69b1eda437fc5993fc07e3b5ea066878988",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/index.html",
+      "tamanho": 4220,
+      "sha": "6f2195a7588ae361aca758835e8265b5e88f28fc",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "pagina",
+      "extensao": "html",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/konector.js",
+      "tamanho": 201,
+      "sha": "429f7e1998c85a72fe5da8797f1afed8cdc7b72f",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/manifesto.json",
+      "tamanho": 2261,
+      "sha": "f361133454e8cc5523eb8f62febdb3bb9f28a33a",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/nucleo.js",
+      "tamanho": 2493,
+      "sha": "062922e2975e8f71d764b2da73f7327e1cab81f6",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/logica/funcao-chamada.js",
+      "tamanho": 630,
+      "sha": "0d9106954b328b57f4924566934d0ca127fbaba5",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/logica/funcao-chamada.py",
+      "tamanho": 395,
+      "sha": "77638d9bb54f2aa0f1ce13cddf13426be85c04b9",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/logica/funcao-chamada.schema.json",
+      "tamanho": 182,
+      "sha": "08a1a4e767c996b8adc73de61c435150f9b5ec78",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/logica/montar-algoritmo.js",
+      "tamanho": 640,
+      "sha": "c3a39a59f4d4fe5379bfd1ba5da581f52c53747d",
+      "dona": "kbd",
+      "combinadas": [
+        "forja"
+      ],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/logica/montar-algoritmo.py",
+      "tamanho": 401,
+      "sha": "a7bec482cc7f33ea34f14c7d501a4278fbd9bf8d",
+      "dona": "kbd",
+      "combinadas": [
+        "forja"
+      ],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/logica/montar-algoritmo.schema.json",
+      "tamanho": 184,
+      "sha": "dc0c21c2492420c0d65a57a1f9df012f8c6b2eb8",
+      "dona": "kbd",
+      "combinadas": [
+        "forja"
+      ],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/logica/regras-kod.js",
+      "tamanho": 610,
+      "sha": "c4aff9193ed15905608528b9b3bee30a7c819086",
+      "dona": "kod",
+      "combinadas": [
+        "kbd"
+      ],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/logica/regras-kod.py",
+      "tamanho": 383,
+      "sha": "dd7995befe1f5dfdf2693d964013294ee22d3ad8",
+      "dona": "kod",
+      "combinadas": [
+        "kbd"
+      ],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/logica/regras-kod.schema.json",
+      "tamanho": 178,
+      "sha": "427f4e52ce9c44677c6787332229884b75cbebd8",
+      "dona": "kod",
+      "combinadas": [
+        "kbd"
+      ],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/logica/testar-logica.js",
+      "tamanho": 625,
+      "sha": "47b7354bf0f880bb8ad0c339534f6042e7a3b7be",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/logica/testar-logica.py",
+      "tamanho": 392,
+      "sha": "6e959edf62787c5c17bf742bd9f7f82e49fae8fe",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/logica/testar-logica.schema.json",
+      "tamanho": 181,
+      "sha": "fd4dea03223ab7dce406558a08a0a2584c7dc10b",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/logica/validar-schema.js",
+      "tamanho": 630,
+      "sha": "7ccf4a601db7d043ab775e0d1d273b7895b2314c",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/logica/validar-schema.py",
+      "tamanho": 395,
+      "sha": "987c0dd2ec70efd9ff5a66fec4c5bb08335dcc74",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/logica/validar-schema.schema.json",
+      "tamanho": 182,
+      "sha": "166006576612148e725c4881310cd9d2880a327a",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/codigo/analisar-ast.js",
+      "tamanho": 620,
+      "sha": "3f4071a7442c580d53111ae85466a182a721e236",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/codigo/analisar-ast.py",
+      "tamanho": 389,
+      "sha": "aa4f477d6394f7f430d987ca51e15369ac1e76eb",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/codigo/analisar-ast.schema.json",
+      "tamanho": 180,
+      "sha": "020bec3bb01294b22eb15eb0cfa7ef340b3a19fd",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/codigo/corrigir-erro.js",
+      "tamanho": 625,
+      "sha": "303455a1a38cbce09b3f7cfe081cf5635f041054",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/codigo/corrigir-erro.py",
+      "tamanho": 392,
+      "sha": "f8c9d86918c6fac5ba2b377c3ebf4cd03b82a34b",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/codigo/corrigir-erro.schema.json",
+      "tamanho": 181,
+      "sha": "c0090d81ba2f912fdb7d3a9b2566ac6e51fa8e43",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/codigo/gerar-codigo.js",
+      "tamanho": 620,
+      "sha": "520cdb1f0b0c86541aba917d872d90eda6c3f87a",
+      "dona": "kbd",
+      "combinadas": [
+        "forja"
+      ],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/codigo/gerar-codigo.py",
+      "tamanho": 389,
+      "sha": "da9a8030f81f997d3facf2ac19ec20d465b07074",
+      "dona": "kbd",
+      "combinadas": [
+        "forja"
+      ],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/codigo/gerar-codigo.schema.json",
+      "tamanho": 180,
+      "sha": "1d6193ade8f9443cef24cb393d1561eaedd14d90",
+      "dona": "kbd",
+      "combinadas": [
+        "forja"
+      ],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/codigo/identificar-linguagem.js",
+      "tamanho": 665,
+      "sha": "cc1ce7d046eb6ca6e0363ea122a4ec37945a38d2",
+      "dona": "kbd",
+      "combinadas": [
+        "kod"
+      ],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/codigo/identificar-linguagem.py",
+      "tamanho": 416,
+      "sha": "2cbaa529e0bdfb94f614e32145c9d6d3e9df2a62",
+      "dona": "kbd",
+      "combinadas": [
+        "kod"
+      ],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/codigo/identificar-linguagem.schema.json",
+      "tamanho": 189,
+      "sha": "ccc382dd615be99e56437337a7360b2121297146",
+      "dona": "kbd",
+      "combinadas": [
+        "kod"
+      ],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/codigo/revisar-codigo.js",
+      "tamanho": 630,
+      "sha": "850be69089c7a2e2ef757c08c00064e5e18bcc8c",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/codigo/revisar-codigo.py",
+      "tamanho": 395,
+      "sha": "ded92903e008ecd46f420e399acbacfe20e915e6",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/codigo/revisar-codigo.schema.json",
+      "tamanho": 182,
+      "sha": "a9d5a680c8fc2865bf828ac06af589ba7b7dd21b",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/compactacao/compactar-sem-perda.js",
+      "tamanho": 675,
+      "sha": "146e505fbbab7951f55042cb7f9dbcce702605f5",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/compactacao/compactar-sem-perda.py",
+      "tamanho": 420,
+      "sha": "ad30a6114b4491bc1ccdb3c2a855d34fb6d78db3",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/compactacao/compactar-sem-perda.schema.json",
+      "tamanho": 192,
+      "sha": "28641c52673c018bb1b6508742c09d729a31e88e",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/compactacao/deduplicar-blocos.js",
+      "tamanho": 665,
+      "sha": "c0da2ed3bc87a3021d8c0eadc48146c1863a4ec3",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/compactacao/deduplicar-blocos.py",
+      "tamanho": 414,
+      "sha": "5aeb35df3093e3ac33d3edc08f3f6043d863b47e",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/compactacao/deduplicar-blocos.schema.json",
+      "tamanho": 190,
+      "sha": "49ded8ea9fd8e80cf83502cf3701fe09d4b9f8c4",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/compactacao/delta-versoes.js",
+      "tamanho": 645,
+      "sha": "e4a59eaa256904b3fc60117e4a607c6b4ead1cd5",
+      "dona": "alfa",
+      "combinadas": [
+        "kor"
+      ],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/compactacao/delta-versoes.py",
+      "tamanho": 402,
+      "sha": "c33043edbc217278c6b49724d2d74a52d0575894",
+      "dona": "alfa",
+      "combinadas": [
+        "kor"
+      ],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/compactacao/delta-versoes.schema.json",
+      "tamanho": 186,
+      "sha": "3b72eed7dd450504a761d48a4989e58500277d31",
+      "dona": "alfa",
+      "combinadas": [
+        "kor"
+      ],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/compactacao/descompactar.js",
+      "tamanho": 640,
+      "sha": "8e314fced78052e72915bdb2e9002a60f6930579",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/compactacao/descompactar.py",
+      "tamanho": 399,
+      "sha": "f1006a11b7d604d5ff6761bf99c99023e2a833d8",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/compactacao/descompactar.schema.json",
+      "tamanho": 185,
+      "sha": "55aa16cf11fccb4304f4b10a7046c91dae3264c5",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/compactacao/provar-volta-hash.js",
+      "tamanho": 665,
+      "sha": "e976d498ea2e08a6c1d4800f3197a66f10bd2737",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/compactacao/provar-volta-hash.py",
+      "tamanho": 414,
+      "sha": "0fb54f27a31b2d1ec134a63bed5c1450884dffad",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/compactacao/provar-volta-hash.schema.json",
+      "tamanho": 190,
+      "sha": "cc0499e86997bf9c220a68bb16cbc181820c5fd5",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/dados/buscar-dados.js",
+      "tamanho": 616,
+      "sha": "10ab55bee3404dfb4788d778dcc50824279ee505",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/dados/buscar-dados.py",
+      "tamanho": 387,
+      "sha": "71581da0e2c6f96c4e07f0f72bb8fcbf02e937bc",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/dados/buscar-dados.schema.json",
+      "tamanho": 179,
+      "sha": "7215b23f2399fa72bd62402c67eb74134072323b",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/dados/exportar.js",
+      "tamanho": 596,
+      "sha": "4c001bba07b73fb32edd225cb1e52d783113a0d0",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/dados/exportar.py",
+      "tamanho": 375,
+      "sha": "fe879186466fe4ead98f9e2db096a3ac6efaceca",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/dados/exportar.schema.json",
+      "tamanho": 175,
+      "sha": "652e5ed710733823d3d506126364a57eb1b0a114",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/dados/guardar-offline.js",
+      "tamanho": 631,
+      "sha": "e2be3ff3a792bf72bf9da44731e2de87791b9eb6",
+      "dona": "alfa",
+      "combinadas": [
+        "kbd"
+      ],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/dados/guardar-offline.py",
+      "tamanho": 396,
+      "sha": "0c1e1ffefc88614ef7bca0f23e79e5fa18c5cbc7",
+      "dona": "alfa",
+      "combinadas": [
+        "kbd"
+      ],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/dados/guardar-offline.schema.json",
+      "tamanho": 182,
+      "sha": "6e7a0d1f593aba6ed34e18fe6bd8911fda4d8587",
+      "dona": "alfa",
+      "combinadas": [
+        "kbd"
+      ],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/dados/importar.js",
+      "tamanho": 596,
+      "sha": "fa3b79eb52c503fafef4a5dee01f413a0ffde9ea",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/dados/importar.py",
+      "tamanho": 375,
+      "sha": "c9eea236e4542482cd2c5debdfa49a76ce61f218",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/dados/importar.schema.json",
+      "tamanho": 175,
+      "sha": "bb159186f51a1a82da9a03915890a838b6483c7c",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/dados/sincronizar.js",
+      "tamanho": 611,
+      "sha": "0c1af791238df1c045da5be3705e2dbf0ce07051",
+      "dona": "kbd",
+      "combinadas": [
+        "sok"
+      ],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/dados/sincronizar.py",
+      "tamanho": 384,
+      "sha": "c56460605d73a11e37891ec9333ef8f811213c5b",
+      "dona": "kbd",
+      "combinadas": [
+        "sok"
+      ],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/modulos/dados/sincronizar.schema.json",
+      "tamanho": 178,
+      "sha": "1d12d960658ac2ce5bd267e43ea5cb7f01cde1c1",
+      "dona": "kbd",
+      "combinadas": [
+        "sok"
+      ],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/testes/codigo-analisar-ast.md",
+      "tamanho": 159,
+      "sha": "588562e7a4b49778a2c891284aaf842cccca7fb3",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/testes/codigo-corrigir-erro.md",
+      "tamanho": 161,
+      "sha": "358e9374fe5a768f626b6dff8db5bdb20974ede7",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/testes/codigo-gerar-codigo.md",
+      "tamanho": 159,
+      "sha": "6069bc63e1731754a24aa46e385454003f5d9056",
+      "dona": "kbd",
+      "combinadas": [
+        "forja"
+      ],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/testes/codigo-identificar-linguagem.md",
+      "tamanho": 177,
+      "sha": "3c8c47a373b4d053bfe71be1f85cdfbba32592a9",
+      "dona": "kbd",
+      "combinadas": [
+        "kod"
+      ],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/testes/codigo-revisar-codigo.md",
+      "tamanho": 163,
+      "sha": "799bebc9a14cfdb74faf23f231c36651555e01ce",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/testes/compactacao-compactar-sem-perda.md",
+      "tamanho": 173,
+      "sha": "eb916e05e03103b3a8178b3eaf3fc41fc79efc72",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/testes/compactacao-deduplicar-blocos.md",
+      "tamanho": 169,
+      "sha": "325cbd33211446702cb60898ceb8bf64c4c5fe41",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/testes/compactacao-delta-versoes.md",
+      "tamanho": 161,
+      "sha": "b502c4928d7306548d365f9221b2d67aa2ddb990",
+      "dona": "alfa",
+      "combinadas": [
+        "kor"
+      ],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/testes/compactacao-descompactar.md",
+      "tamanho": 159,
+      "sha": "a3eebdece559b1c146b77d0e543ad7d45fcea4ac",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/testes/compactacao-provar-volta-hash.md",
+      "tamanho": 169,
+      "sha": "9f8f7a80a50ff806ab46468e1b46ce797ab63c27",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/testes/dados-buscar-dados.md",
+      "tamanho": 159,
+      "sha": "8ec5767782ce64697ece7b3601a052a513f97c12",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/testes/dados-exportar.md",
+      "tamanho": 151,
+      "sha": "a59d8bfc8f549e941d8dc9d59194cce36a7ac1ad",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/testes/dados-guardar-offline.md",
+      "tamanho": 165,
+      "sha": "b809db4b20bc90d284ead7de9b55e74bc9b38f20",
+      "dona": "alfa",
+      "combinadas": [
+        "kbd"
+      ],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/testes/dados-importar.md",
+      "tamanho": 151,
+      "sha": "44fb16696a58ba81dd6c375552657ae596c52d91",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/testes/dados-sincronizar.md",
+      "tamanho": 157,
+      "sha": "d27ebf9e4fd4a1806ee0468929c258726aeec9b9",
+      "dona": "kbd",
+      "combinadas": [
+        "sok"
+      ],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/testes/logica-funcao-chamada.md",
+      "tamanho": 163,
+      "sha": "95fa0cea2f4ec678167dd89cd194e9615bc539ea",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/testes/logica-montar-algoritmo.md",
+      "tamanho": 167,
+      "sha": "004510f0161c2ffff3eb70d7d5079ccb2d7950db",
+      "dona": "kbd",
+      "combinadas": [
+        "forja"
+      ],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/testes/logica-regras-kod.md",
+      "tamanho": 155,
+      "sha": "430f28e87a115991537156649d745ab0af023cdd",
+      "dona": "kod",
+      "combinadas": [
+        "kbd"
+      ],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/testes/logica-testar-logica.md",
+      "tamanho": 161,
+      "sha": "af6b3ba00e63228e503815550df6ce4cd5c706ef",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/testes/logica-validar-schema.md",
+      "tamanho": 163,
+      "sha": "6768c2e6a46a77570ea428ff047cc5a639caaff9",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/reconhecimento-geral/README.md",
+      "tamanho": 833,
+      "sha": "5d1a40f73f741c0429083a32437272e6609529a2",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "documento",
+      "extensao": "md",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/reconhecimento-geral/cerebro-aprendizado.js",
+      "tamanho": 1503,
+      "sha": "d8872329be8f417d48420ac08ae3e45d090de627",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/reconhecimento-geral/cerebro-aprendizado.py",
+      "tamanho": 934,
+      "sha": "f4020ad7a6a91c4adf7f46bde01719dbae5350ee",
+      "dona": "alfa",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/reconhecimento-geral/identificador-intencao.js",
+      "tamanho": 1212,
+      "sha": "51bb1e1e50281fc4ef37bde36dc9f1ce2ebd0386",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/reconhecimento-geral/identificador-intencao.py",
+      "tamanho": 1078,
+      "sha": "eab2cae7d43f0273fc9a8974208535e4c3b7a6d5",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "py",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/reconhecimento-geral/index.html",
+      "tamanho": 12916,
+      "sha": "71f906257e8499e17dae7c155028380b4145f670",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "pagina",
+      "extensao": "html",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/reconhecimento-geral/indice-criacoes.json",
+      "tamanho": 3618,
+      "sha": "a74e6c3bc06791ff8a68b6487985b00339db4db0",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/reconhecimento-geral/kod-konector-tempo-real.js",
+      "tamanho": 1843,
+      "sha": "8f178bf4f87b2cb549715c3bbb5a67d0396cf1ec",
+      "dona": "kod",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/reconhecimento-geral/manifesto-aprendizado.json",
+      "tamanho": 4810,
+      "sha": "6520db7fc71454c5980df9872f70465ff65ce621",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/reconhecimento-geral/manifesto-reconhecimento.json",
+      "tamanho": 2418,
+      "sha": "5e8e9b6bb5e932c20884a8150500a1be69868b24",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/reconhecimento-geral/mapa-geral.js",
+      "tamanho": 12642,
+      "sha": "c59e376b26ccdbd168cfc01b265fb197fa41472c",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "js",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/reconhecimento-geral/mapa-geral.json",
+      "tamanho": 12622,
+      "sha": "9165eb9113dfc3f4b016541b4ddd313efc2aabb8",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/reconhecimento-geral/teste-reconhecimento.mjs",
+      "tamanho": 570,
+      "sha": "2d146d226b6619bd897ab5c36cddc15fe2fc9cc8",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "mjs",
+      "conteudoLido": false
+    },
+    {
+      "repo": "kbd",
+      "caminho": "funcionamento-real/reconhecimento-geral/treinamento-da-ia.json",
+      "tamanho": 2200,
+      "sha": "b2a4aceca71920b51dae08d8e6b67773941c0020",
+      "dona": "kbd",
+      "combinadas": [],
+      "tipo": "codigo",
+      "extensao": "json",
+      "conteudoLido": false
+    }
+  ],
+  "funcoes": [],
+  "criacoes": [
+    {
+      "repo": "alfa",
+      "dona": "alfa",
+      "caminho": "laboratorio/renderizador.html"
+    },
+    {
+      "repo": "alfa",
+      "dona": "alfa",
+      "caminho": "prompt-master/"
+    },
+    {
+      "repo": "alfa",
+      "dona": "alfa",
+      "caminho": "cerebro/"
+    },
+    {
+      "repo": "alfa",
+      "dona": "alfa",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "kai",
+      "dona": "kai",
+      "caminho": "prompt-master/index.html"
+    },
+    {
+      "repo": "kai",
+      "dona": "kai",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "kbd",
+      "dona": "kbd",
+      "caminho": "versoes/interna/logica/"
+    },
+    {
+      "repo": "kbd",
+      "dona": "kbd",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "kor",
+      "dona": "kor",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "konversa",
+      "dona": "konversa",
+      "caminho": "index.html (dicionario de pronuncia)"
+    },
+    {
+      "repo": "konversa",
+      "dona": "konversa",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "keditor",
+      "dona": "keditor",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "sok",
+      "dona": "sok",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "forja",
+      "dona": "forja",
+      "caminho": "k-onvertor/"
+    },
+    {
+      "repo": "forja",
+      "dona": "forja",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "omega",
+      "dona": "omega",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "sistemak",
+      "dona": "sistemak",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "ktp",
+      "dona": "ktp",
+      "caminho": "versoes/interna/treinamento/"
+    },
+    {
+      "repo": "ktp",
+      "dona": "ktp",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "kafortunado",
+      "dona": "kafortunado",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "kalma",
+      "dona": "kalma",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "kloja",
+      "dona": "kloja",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "komfome",
+      "dona": "komfome",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "klone",
+      "dona": "klone",
+      "caminho": "funcionamento-real/"
+    },
+    {
+      "repo": "kod",
+      "dona": "kod",
+      "caminho": "linguagem/"
+    },
+    {
+      "repo": "kod",
+      "dona": "kod",
+      "caminho": "funcionamento-real/"
+    }
+  ],
+  "resumo": {
+    "repositorios": 17,
+    "arquivos": 103,
+    "funcoes": 0,
+    "criacoes": 26,
+    "conteudosLidos": 0
+  },
+  "nota": "Indice inicial gerado do que ja e conhecido deste repositorio e das criacoes das 17 IAs. Ao abrir a pagina, o indexador le a arvore real dos 17 repositorios e atualiza este entendimento automaticamente."
+}
