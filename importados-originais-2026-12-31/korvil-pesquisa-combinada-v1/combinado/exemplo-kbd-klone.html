@@ -1,0 +1,16 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KORVIL Pesquisa Combinada</title>
+<style>body{margin:0;background:#050510;color:#fff;font-family:Arial,sans-serif;padding:20px}main{max-width:720px;margin:auto}h1{color:#00e5ff}input,button{width:100%;padding:14px;margin:8px 0;border-radius:12px;border:1px solid #00e5ff;background:#111128;color:#fff;font-size:16px;box-sizing:border-box}button{background:#3b0764;cursor:pointer}#saida{white-space:pre-wrap;background:#0b0b1e;border:1px solid #333;border-radius:12px;padding:16px;min-height:120px}a{color:#00e5ff}</style></head>
+<body><main><h1>⚡ Pesquisa Combinada KORVIL</h1><p>K-B.D pesquisa → K-LONE extrai → Kai resume → K-ONVERSA fala.</p>
+<input id="assunto" placeholder="Ex.: musculação para iniciantes"><button id="pesquisar">Pesquisar e falar</button><div id="saida">Digite um assunto.</div></main>
+<script type="module">
+import { executarPesquisaCombinada } from './comando-central.js';
+const saida=document.getElementById('saida');
+document.getElementById('pesquisar').onclick=async()=>{
+  const assunto=document.getElementById('assunto').value.trim();
+  saida.textContent='Pesquisando...';
+  try{
+    const r=await executarPesquisaCombinada({assunto,iaPedido:'kai',nicho:'geral',falarResposta:true});
+    saida.innerHTML=r.ok ? r.resposta+'\n\nFontes:\n'+r.fontes.map(f=>'<a href="'+f.url+'" target="_blank" rel="noopener">'+f.titulo+'</a>').join('\n') : 'Não consegui: '+r.motivo;
+  }catch(e){ saida.textContent='Erro: '+e.message; }
+};
+</script></body></html>

@@ -1,0 +1,12 @@
+{
+ "repo": "kbd",
+ "data": "2026-12-31",
+ "arquivos": [
+  "bibliotecas-todos-repos-v1/kbd/biblioteca-korvil/README.md",
+  "bibliotecas-todos-repos-v1/kbd/biblioteca-korvil/index.html",
+  "korvil-pesquisa-combinada-v1/combinado/exemplo-kbd-klone.html",
+  "korvil-pesquisa-combinada-v1/repos/kbd/pesquisa-rapida/cache-fontes.js",
+  "korvil-pesquisa-combinada-v1/repos/kbd/pesquisa-rapida/ler-fontes.js",
+  "korvil-pesquisa-combinada-v1/repos/kbd/pesquisa-rapida/pesquisar.js"
+ ]
+}
