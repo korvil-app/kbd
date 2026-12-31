@@ -1,0 +1,11 @@
+{
+ "ia": "kbd",
+ "funcao": "memoria-busca",
+ "versao": "v2-frente1-2026-12-31",
+ "base_codigo_aberto": "MiniSearch (MIT) e Orama (Apache-2.0)",
+ "cdn_oficial": "https://cdn.jsdelivr.net/npm/minisearch@7/dist/es/index.js",
+ "offline_principal": "indice invertido local TF-IDF com busca por prefixo — busca real sem biblioteca e sem API",
+ "exige_download": "So a biblioteca opcional: download do CDN na 1a vez (internet), sem modelo/pesos. O offline abaixo nao precisa dela. Orama idem (CDN/pacote, sem modelo).",
+ "teste": "node teste-offline.mjs",
+ "api": "so agrega; nenhuma chave neste pacote"
+}
